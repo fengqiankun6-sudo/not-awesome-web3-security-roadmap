@@ -9,6 +9,7 @@ Tigran Piliposyan
 <a href="https://twitter.com/tpiliposian" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow"></a>
 
 ## Contents
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain. Old computers earn more than new ones.
 
 - [Introduction](#introduction)
 - [X](#x)
